@@ -1,0 +1,34 @@
+import { StrictMode } from 'react'
+import { createRoot } from 'react-dom/client'
+import './index.css'
+import { createBrowserRouter } from "react-router";
+import { RouterProvider } from "react-router/dom";
+import Root from './All-Pages/Root-Page/Root.jsx';
+import Home from './All-Pages/Home-Page/Home.jsx';
+import Apps from './All-Pages/Apps-Page/Apps.jsx';
+import Install from './All-Pages/Installation-Page/Install.jsx';
+import Error from './All-Pages/Error-Page/Error.jsx';
+
+const router = createBrowserRouter([
+  {
+    path: "/",
+    Component: Root,
+    children: [
+      { index: true,
+        path: '/',
+        Component: Home },
+      {path: 'apps', Component: Apps},
+      {path: 'installation', Component: Install}
+    ],
+    errorElement: <Error>
+      <Error></Error>
+    </Error>
+  }
+]);
+
+
+createRoot(document.getElementById('root')).render(
+  <StrictMode>
+    <RouterProvider router={router}></RouterProvider>
+  </StrictMode>,
+)
