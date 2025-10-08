@@ -16,6 +16,11 @@ const router = createBrowserRouter([
     children: [
       { index: true,
         path: '/',
+        loader: async()=>{
+          const res = await fetch('/Data.json');
+          const data = await res.json();
+          return data;
+        },
         Component: Home },
       {path: 'apps', Component: Apps},
       {path: 'installation', Component: Install}

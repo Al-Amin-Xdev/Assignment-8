@@ -1,0 +1,362 @@
+[
+  {
+    "image": "https://i.ibb.co/app1.png",
+    "title": "FocusPro",
+    "companyName": "MindLab Inc.",
+    "id": 1,
+    "description": "A productivity app that helps you stay focused with smart task timers and analytics.",
+    "size": 52,
+    "reviews": 12450,
+    "ratingAvg": 4.6,
+    "downloads": 2300000,
+    "ratings": [
+      { "name": "1 star", "count": 420 },
+      { "name": "2 star", "count": 620 },
+      { "name": "3 star", "count": 1450 },
+      { "name": "4 star", "count": 3450 },
+      { "name": "5 star", "count": 6510 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/app2.png",
+    "title": "FitTrack",
+    "companyName": "ActiveLife",
+    "id": 2,
+    "description": "Track your workouts, calories, and steps all in one place with personalized fitness insights.",
+    "size": 67,
+    "reviews": 22100,
+    "ratingAvg": 4.3,
+    "downloads": 4100000,
+    "ratings": [
+      { "name": "1 star", "count": 850 },
+      { "name": "2 star", "count": 1030 },
+      { "name": "3 star", "count": 2200 },
+      { "name": "4 star", "count": 6800 },
+      { "name": "5 star", "count": 11220 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/app3.png",
+    "title": "TravelMate",
+    "companyName": "WanderTech",
+    "id": 3,
+    "description": "Your ultimate travel planner with itineraries, hotel deals, and real-time flight tracking.",
+    "size": 89,
+    "reviews": 15400,
+    "ratingAvg": 4.7,
+    "downloads": 3500000,
+    "ratings": [
+      { "name": "1 star", "count": 340 },
+      { "name": "2 star", "count": 520 },
+      { "name": "3 star", "count": 1600 },
+      { "name": "4 star", "count": 4200 },
+      { "name": "5 star", "count": 8740 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/app4.png",
+    "title": "NoteNest",
+    "companyName": "Cloudify",
+    "id": 4,
+    "description": "A clean, cloud-synced note-taking app that keeps your thoughts organized and searchable.",
+    "size": 41,
+    "reviews": 9800,
+    "ratingAvg": 4.5,
+    "downloads": 1900000,
+    "ratings": [
+      { "name": "1 star", "count": 290 },
+      { "name": "2 star", "count": 490 },
+      { "name": "3 star", "count": 1200 },
+      { "name": "4 star", "count": 2700 },
+      { "name": "5 star", "count": 5120 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/app5.png",
+    "title": "CookBook+",
+    "companyName": "TasteLab",
+    "id": 5,
+    "description": "Discover and share thousands of recipes, with smart meal planning and grocery lists.",
+    "size": 75,
+    "reviews": 14300,
+    "ratingAvg": 4.8,
+    "downloads": 4600000,
+    "ratings": [
+      { "name": "1 star", "count": 250 },
+      { "name": "2 star", "count": 420 },
+      { "name": "3 star", "count": 950 },
+      { "name": "4 star", "count": 2800 },
+      { "name": "5 star", "count": 9880 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/app6.png",
+    "title": "EduQuest",
+    "companyName": "Learnify Ltd.",
+    "id": 6,
+    "description": "Interactive online courses and quizzes that make learning engaging and measurable.",
+    "size": 120,
+    "reviews": 16800,
+    "ratingAvg": 4.4,
+    "downloads": 5200000,
+    "ratings": [
+      { "name": "1 star", "count": 600 },
+      { "name": "2 star", "count": 780 },
+      { "name": "3 star", "count": 1800 },
+      { "name": "4 star", "count": 4500 },
+      { "name": "5 star", "count": 9120 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/app7.png",
+    "title": "BudgetBee",
+    "companyName": "SmartFinance",
+    "id": 7,
+    "description": "Manage your daily expenses and savings with AI-based financial tracking and tips.",
+    "size": 56,
+    "reviews": 11200,
+    "ratingAvg": 4.2,
+    "downloads": 2400000,
+    "ratings": [
+      { "name": "1 star", "count": 510 },
+      { "name": "2 star", "count": 770 },
+      { "name": "3 star", "count": 2000 },
+      { "name": "4 star", "count": 3800 },
+      { "name": "5 star", "count": 6120 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/app8.png",
+    "title": "HealthPlus",
+    "companyName": "MediLife",
+    "id": 8,
+    "description": "Monitor your blood pressure, heart rate, and fitness goals in one unified dashboard.",
+    "size": 94,
+    "reviews": 24300,
+    "ratingAvg": 4.9,
+    "downloads": 8000000,
+    "ratings": [
+      { "name": "1 star", "count": 430 },
+      { "name": "2 star", "count": 540 },
+      { "name": "3 star", "count": 1200 },
+      { "name": "4 star", "count": 3800 },
+      { "name": "5 star", "count": 18330 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/app9.png",
+    "title": "PhotoCraft",
+    "companyName": "Pixeloid",
+    "id": 9,
+    "description": "Powerful photo editor with AI filters, retouch tools, and cloud sync support.",
+    "size": 118,
+    "reviews": 18800,
+    "ratingAvg": 4.6,
+    "downloads": 5600000,
+    "ratings": [
+      { "name": "1 star", "count": 680 },
+      { "name": "2 star", "count": 830 },
+      { "name": "3 star", "count": 1400 },
+      { "name": "4 star", "count": 4200 },
+      { "name": "5 star", "count": 9690 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/app10.png",
+    "title": "LangEase",
+    "companyName": "GloboLearn",
+    "id": 10,
+    "description": "Learn new languages easily with speech recognition and daily practice games.",
+    "size": 103,
+    "reviews": 20100,
+    "ratingAvg": 4.7,
+    "downloads": 7000000,
+    "ratings": [
+      { "name": "1 star", "count": 540 },
+      { "name": "2 star", "count": 720 },
+      { "name": "3 star", "count": 1600 },
+      { "name": "4 star", "count": 4100 },
+      { "name": "5 star", "count": 11140 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/app11.png",
+    "title": "SleepWell",
+    "companyName": "RestEasy",
+    "id": 11,
+    "description": "Sleep tracker and relaxation app with soothing sounds and guided meditations.",
+    "size": 84,
+    "reviews": 8700,
+    "ratingAvg": 4.5,
+    "downloads": 1900000,
+    "ratings": [
+      { "name": "1 star", "count": 210 },
+      { "name": "2 star", "count": 400 },
+      { "name": "3 star", "count": 800 },
+      { "name": "4 star", "count": 2600 },
+      { "name": "5 star", "count": 4690 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/app12.png",
+    "title": "ChatBox",
+    "companyName": "Connectify",
+    "id": 12,
+    "description": "Fast and secure messaging app with encrypted chat and group sharing options.",
+    "size": 130,
+    "reviews": 27100,
+    "ratingAvg": 4.4,
+    "downloads": 12000000,
+    "ratings": [
+      { "name": "1 star", "count": 1500 },
+      { "name": "2 star", "count": 2000 },
+      { "name": "3 star", "count": 4000 },
+      { "name": "4 star", "count": 7100 },
+      { "name": "5 star", "count": 12500 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/app13.png",
+    "title": "WeatherNow",
+    "companyName": "SkyCast",
+    "id": 13,
+    "description": "Accurate real-time weather updates, radar maps, and alerts for your location.",
+    "size": 78,
+    "reviews": 13400,
+    "ratingAvg": 4.3,
+    "downloads": 3500000,
+    "ratings": [
+      { "name": "1 star", "count": 460 },
+      { "name": "2 star", "count": 720 },
+      { "name": "3 star", "count": 1600 },
+      { "name": "4 star", "count": 4200 },
+      { "name": "5 star", "count": 7420 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/app14.png",
+    "title": "MusicFlow",
+    "companyName": "TuneWorks",
+    "id": 14,
+    "description": "Stream and download your favorite songs with personalized playlists and radio.",
+    "size": 111,
+    "reviews": 31000,
+    "ratingAvg": 4.8,
+    "downloads": 13000000,
+    "ratings": [
+      { "name": "1 star", "count": 700 },
+      { "name": "2 star", "count": 850 },
+      { "name": "3 star", "count": 2300 },
+      { "name": "4 star", "count": 5900 },
+      { "name": "5 star", "count": 21150 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/app15.png",
+    "title": "TaskHero",
+    "companyName": "Planify",
+    "id": 15,
+    "description": "Organize your work and life goals efficiently with AI-powered task management.",
+    "size": 63,
+    "reviews": 9400,
+    "ratingAvg": 4.6,
+    "downloads": 2100000,
+    "ratings": [
+      { "name": "1 star", "count": 340 },
+      { "name": "2 star", "count": 460 },
+      { "name": "3 star", "count": 900 },
+      { "name": "4 star", "count": 2400 },
+      { "name": "5 star", "count": 5300 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/app16.png",
+    "title": "QuickScan",
+    "companyName": "DocuVision",
+    "id": 16,
+    "description": "Scan, edit, and share documents instantly with cloud integration and OCR support.",
+    "size": 70,
+    "reviews": 12700,
+    "ratingAvg": 4.5,
+    "downloads": 3900000,
+    "ratings": [
+      { "name": "1 star", "count": 520 },
+      { "name": "2 star", "count": 600 },
+      { "name": "3 star", "count": 1300 },
+      { "name": "4 star", "count": 3100 },
+      { "name": "5 star", "count": 7180 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/app17.png",
+    "title": "PetCare",
+    "companyName": "HappyTails",
+    "id": 17,
+    "description": "Track pet health, vaccination schedules, and find nearby vets easily.",
+    "size": 59,
+    "reviews": 6700,
+    "ratingAvg": 4.4,
+    "downloads": 1400000,
+    "ratings": [
+      { "name": "1 star", "count": 190 },
+      { "name": "2 star", "count": 310 },
+      { "name": "3 star", "count": 800 },
+      { "name": "4 star", "count": 1800 },
+      { "name": "5 star", "count": 3600 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/app18.png",
+    "title": "MindEase",
+    "companyName": "ZenLabs",
+    "id": 18,
+    "description": "Guided meditation and mood tracking for better focus and emotional health.",
+    "size": 86,
+    "reviews": 9800,
+    "ratingAvg": 4.7,
+    "downloads": 2600000,
+    "ratings": [
+      { "name": "1 star", "count": 250 },
+      { "name": "2 star", "count": 390 },
+      { "name": "3 star", "count": 800 },
+      { "name": "4 star", "count": 2200 },
+      { "name": "5 star", "count": 6160 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/app19.png",
+    "title": "SmartHome",
+    "companyName": "HomeLink",
+    "id": 19,
+    "description": "Control your home lights, fans, and devices with voice commands and automation.",
+    "size": 102,
+    "reviews": 15400,
+    "ratingAvg": 4.3,
+    "downloads": 4200000,
+    "ratings": [
+      { "name": "1 star", "count": 620 },
+      { "name": "2 star", "count": 900 },
+      { "name": "3 star", "count": 2000 },
+      { "name": "4 star", "count": 4100 },
+      { "name": "5 star", "count": 7780 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/app20.png",
+    "title": "GameVault",
+    "companyName": "PlaySphere",
+    "id": 20,
+    "description": "Discover trending mobile games, track progress, and earn rewards as you play.",
+    "size": 145,
+    "reviews": 32100,
+    "ratingAvg": 4.8,
+    "downloads": 15000000,
+    "ratings": [
+      { "name": "1 star", "count": 800 },
+      { "name": "2 star", "count": 1100 },
+      { "name": "3 star", "count": 2600 },
+      { "name": "4 star", "count": 7500 },
+      { "name": "5 star", "count": 20100 }
+    ]
+  }
+]
