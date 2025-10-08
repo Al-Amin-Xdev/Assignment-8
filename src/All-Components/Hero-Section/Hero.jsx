@@ -10,7 +10,7 @@ const Hero = () => {
           <p className="py-2">
             At HERO.IO , we craft innovative apps designed to make everyday life simpler, smarter, and more exciting.Our goal is to turn your ideas into digital experiences that truly make an impact.
           </p>
-          <div className="flex justify-evenly">
+          <div className="flex justify-evenly items-center">
             <button className="btn btn-primary"><a href="https://play.google.com/store/games?hl=en&pli=1">Google Play</a></button>
             <button className="btn btn-primary"><a href="https://www.apple.com/app-store/">Apps Store</a></button>
           </div>

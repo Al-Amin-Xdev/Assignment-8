@@ -15,12 +15,12 @@ const NavBar = () => {
           isActive
             ? "text-white rounded-md bg-blue-600 font-bold"
             : "text-gray-700 hover:text-blue-500" 
-        } ><li className="m-2 text-sm font-bold" >About</li></NavLink>
+        } ><li className="m-2 text-sm font-bold" >Apps</li></NavLink>
       <NavLink to={'/installation'} className={({ isActive }) =>
           isActive
             ? "text-white rounded-md bg-blue-600 font-bold" 
             : "text-gray-700 hover:text-blue-500" 
-        } ><li className="m-2 text-sm font-bold" >Reading Status</li></NavLink>
+        } ><li className="m-2 text-sm font-bold" >Installation</li></NavLink>
     
     </>
 
@@ -65,7 +65,7 @@ const NavBar = () => {
         </ul>
       </div>
       <div className="navbar-end">
-        <a className="btn">Button</a>
+        <a className="btn bg-purple-600 text-white rounded-md" href="https://github.com/Al-Amin-Xdev">Contribution</a>
       </div>
     </div>
   );

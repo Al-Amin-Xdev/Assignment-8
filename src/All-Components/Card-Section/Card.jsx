@@ -1,7 +1,22 @@
 import React from "react";
 
-const Card = () => {
+const Card = ({app}) => {
+
+    const {
+        image,
+        title,
+        companyName,
+        id,
+        description,
+        size,
+        reviews,
+        ratingAvg,
+        downloads,
+        ratings
+    } = app;
+
   return (
+
     <div className="card bg-base-100 shadow-sm p-2 w-full mx-auto border border-blue-950 ">
       <figure>
         <img
@@ -10,14 +25,15 @@ const Card = () => {
         />
       </figure>
       <div className="card-body">
-        <h2 className="card-title">Card Title</h2>
-        <p>
-          A card component has a figure, a body part, and inside body there are
-          title and actions parts
-        </p>
+        <h2 className="card-title">{title}: {description}</h2>
+        
         {/* <div className="card-actions justify-end">
           <button className="btn btn-primary">Buy Now</button>
         </div> */}
+      </div>
+      <div className="flex justify-between w-full mx-auto px-2">
+            <span className="flex gap-1"><img className="w-[20px] h-[20px]" src="/icon-downloads.png" alt="" /><p className="font-bold">{downloads}</p></span>
+            <span className="flex gap-1"><img className="w-[20px] h-[20px]"  src="/icon-ratings.png" alt="" /><p className="font-bold">{ratingAvg}</p> </span>
       </div>
     </div>
   );
