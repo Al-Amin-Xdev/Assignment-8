@@ -1,19 +1,17 @@
 import React from "react";
 import { Link, useLoaderData, useParams } from "react-router";
 import { Bar, BarChart, Legend, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
+import { AddToLs } from "../../All-Components/Utility/Ls";
 
 const Details = () => {
   const AllAppData = useLoaderData();
-  // console.log(AllAppData)
   const { Id } = useParams();
   const parsedId = JSON.parse(Id);
-  // console.log(typeof parsedId);
 
   const singleAppObject = AllAppData.filter(
     (singleObj) => singleObj.id === parsedId
   );
   const MainObj = singleAppObject[0];
-  console.log(MainObj);
 
   const {
     image,
@@ -29,7 +27,12 @@ const Details = () => {
   } = MainObj;
 
   const data = ratings;
-  console.log(data);
+  // console.log(data);
+
+
+  const HandleLs = (id)=>{
+    AddToLs(id);
+  }
 
   return (
     <div className="main flex flex-col gap-5 my-3 justify-center">
@@ -47,7 +50,7 @@ const Details = () => {
         <div className="card-body md:w-2/3 flex flex-col justify-between">
           <div>
             <h2 className="text-xl font-bold mb-2 text-blue-900">{title}</h2>
-            <p className="text-gray-600 mb-4">{description}</p>
+            <p className="text-gray-600 mb-4">Description: {description}</p>
           </div>
 
           {/* Ratings & Downloads */}
@@ -73,7 +76,7 @@ const Details = () => {
 
           {/* Install Button */}
           <div className="flex justify-between items-center">
-            <button className="btn bg-blue-600 hover:bg-blue-700 text-white px-6 py-2 rounded-md transition">
+            <button onClick={()=>HandleLs(id)} className="btn bg-blue-600 hover:bg-blue-700 text-white px-6 py-2 rounded-md transition">
               Install
             </button>
 

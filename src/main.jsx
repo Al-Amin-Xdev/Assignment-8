@@ -39,7 +39,13 @@ const router = createBrowserRouter([
         } ,
         Component: Details
         },
-      {path: 'installation', Component: Install}
+      {path: 'installation',
+        loader:async()=>{
+          const res = await fetch('/Data.json');
+          const data = await res.json();
+          return data;
+        } ,
+         Component: Install}
     ],
     errorElement: <Error>
       <Error></Error>

@@ -55,7 +55,7 @@ const NavBar = () => {
             }
           </ul>
         </div>
-        <NavLink to='/'><a className="btn btn-ghost text-xl"><img className="w-[40px] h-[40px]" src="/logo.png" alt="" />Hero.IO</a></NavLink>
+        <NavLink to='/'><button className="btn btn-ghost text-xl"><img className="w-[40px] h-[40px]" src="/logo.png" alt="" />Hero.IO</button></NavLink>
       </div>
       <div className="navbar-center hidden lg:flex">
         <ul className="menu menu-horizontal px-1">
