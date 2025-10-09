@@ -1,34 +1,34 @@
 
-const getItemFromCard =(cartName)=>{
-    const getItem = localStorage.getItem(cartName);
+// Get App id from Local storage
 
-    if(getItem){
-        const storedItem = JSON.parse(getItem);
-        return storedItem;
+const GetItemFromLs = ()=>{
+    const Array = localStorage.getItem('AppCart');
+
+    if(Array){
+
+        const ParsedArray = JSON.parse(Array);
+        return ParsedArray;
     }
     else{
         return [];
     }
-}
+};
 
+// Add Item To local Storage
 
+const AddToLs = (AppId)=>{
 
-const addToCard =(cartName, id)=>{
+    const LocalStorageItem = GetItemFromLs();
 
-    const itemArray = getItemFromCard();
-
-
-    if(itemArray.includes(id)){
-        alert("This App is Already in Applist");
+    if(LocalStorageItem.includes(AppId)){
+        alert("This App is Already Installed");
     }
     else{
-        itemArray.push(id);
-        console.log(itemArray);
-        const newArr = JSON.stringify(itemArray);
-        localStorage.setItem(cartName, newArr);
-        
+        LocalStorageItem.push(AppId);
+        const UpdatedIdArray = JSON.stringify(LocalStorageItem);
+        localStorage.setItem('AppCart', UpdatedIdArray);
     }
 
-}
+};
 
-export {addToCard, getItemFromCard}
+export {AddToLs , GetItemFromLs}

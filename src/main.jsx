@@ -8,6 +8,7 @@ import Home from './All-Pages/Home-Page/Home.jsx';
 import Apps from './All-Pages/Apps-Page/Apps.jsx';
 import Install from './All-Pages/Installation-Page/Install.jsx';
 import Error from './All-Pages/Error-Page/Error.jsx';
+import Details from './All-Pages/Details-Section/Details.jsx';
 
 const router = createBrowserRouter([
   {
@@ -29,6 +30,15 @@ const router = createBrowserRouter([
           return data;
         } ,
         Component: Apps},
+        {
+          path: 'Details/:Id',
+          loader:async()=>{
+          const res = await fetch('/Data.json');
+          const data = await res.json();
+          return data;
+        } ,
+        Component: Details
+        },
       {path: 'installation', Component: Install}
     ],
     errorElement: <Error>

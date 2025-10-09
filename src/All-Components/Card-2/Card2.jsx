@@ -1,25 +1,36 @@
 import React from "react";
+import { useNavigate } from "react-router";
 
 const Card2 = ({apps}) => {
+  const navigate = useNavigate();
 
-       const {
-             image,
-            title,
-            companyName,
-            id,
-            description,
-            size,
-            reviews,
-            ratingAvg,
-            downloads,
-            ratings
-        } = apps;
+  const {
+      image,
+      title,
+      companyName,
+      id,
+      description,
+      size,
+      reviews,
+      ratingAvg,
+      downloads,
+      ratings
+  } = apps;
+
+
+  const handleAppClick = (AppId)=>{
+    console.log("Clicked on card", AppId );
+    // AddToLs(AppId);
+    navigate(`/Details/${AppId}`);
+
+
+  };
 
   return (
-    <div className="card bg-base-100 shadow-sm p-2 w-full mx-auto border border-blue-950 ">
+    <div onClick={()=> handleAppClick(id)} className="card bg-base-100 shadow-sm p-2 w-full mx-auto border border-blue-950 ">
       <figure>
         <img
-          src="https://img.daisyui.com/images/stock/photo-1606107557195-0e29a4b5b4aa.webp"
+          src={image}
           alt="Shoes"
         />
       </figure>
