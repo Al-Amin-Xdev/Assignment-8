@@ -2,6 +2,8 @@ import React, { useEffect, useState } from 'react';
 import Installed from '../Installed-Apps/Installed';
 import { GetItemFromLs } from '../../All-Components/Utility/Ls';
 import { useLoaderData } from 'react-router';
+import 'react-toastify/dist/ReactToastify.css';
+import { ToastContainer, toast } from 'react-toastify';
 
 const Install = () => {
 
@@ -19,7 +21,8 @@ const Install = () => {
     const handleRemove = (id) => {
         const updatedIds = getLs.filter(item => item !== id); 
         setGetLs(updatedIds); 
-        localStorage.setItem("AppCart", JSON.stringify(updatedIds)); 
+        localStorage.setItem("AppCart", JSON.stringify(updatedIds));
+        toast.success("App UnInstalled Successfully!");
     };
 
     const matchedObjects = AllOriginalData.filter(app => getLs.includes(app.id));
@@ -33,6 +36,17 @@ const Install = () => {
                     matchedObjects.map(sApp=> <Installed key={sApp.id} sApp={sApp} handleRemove={handleRemove} ></Installed>)
                 }
             </div>
+            <ToastContainer
+      position="top-right"
+      autoClose={3000}
+      hideProgressBar={false}
+      newestOnTop={false}
+      closeOnClick
+      rtl={false}
+      pauseOnFocusLoss
+      draggable
+      pauseOnHover
+    />
         </div>
     );
 };

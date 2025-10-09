@@ -1,12 +1,17 @@
-import React from "react";
+import React, { useState } from "react";
 import { Link, useLoaderData, useParams } from "react-router";
 import { Bar, BarChart, Legend, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
 import { AddToLs } from "../../All-Components/Utility/Ls";
+import 'react-toastify/dist/ReactToastify.css';
+import { ToastContainer, toast } from 'react-toastify';
 
 const Details = () => {
+
   const AllAppData = useLoaderData();
   const { Id } = useParams();
   const parsedId = JSON.parse(Id);
+
+  const [isInstalled, setIsInstalled] = useState(false);
 
   const singleAppObject = AllAppData.filter(
     (singleObj) => singleObj.id === parsedId
@@ -32,6 +37,8 @@ const Details = () => {
 
   const HandleLs = (id)=>{
     AddToLs(id);
+     toast.success("App Installed Successfully!");
+     setIsInstalled(true);
   }
 
   return (
@@ -76,8 +83,8 @@ const Details = () => {
 
           {/* Install Button */}
           <div className="flex justify-between items-center">
-            <button onClick={()=>HandleLs(id)} className="btn bg-blue-600 hover:bg-blue-700 text-white px-6 py-2 rounded-md transition">
-              Install
+            <button onClick={()=>HandleLs(id)}  disabled={isInstalled} className={`btn bg-blue-900 hover:bg-blue-700 text-white px-6 py-2 rounded-md transition border border-blue-700`}>
+              {isInstalled ? 'Installed' : 'Install'}
             </button>
 
             <Link to="/apps">
@@ -106,6 +113,18 @@ const Details = () => {
             </ResponsiveContainer>
         </div>
       </div>
+        
+    <ToastContainer
+      position="top-right"
+      autoClose={3000}
+      hideProgressBar={false}
+      newestOnTop={false}
+      closeOnClick
+      rtl={false}
+      pauseOnFocusLoss
+      draggable
+      pauseOnHover
+    />
     </div>
   );
 };
