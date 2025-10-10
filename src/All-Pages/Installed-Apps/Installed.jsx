@@ -46,7 +46,7 @@ const Installed = ({sApp, handleRemove}) => {
                 src="/icon-downloads.png"
                 alt="Downloads"
               />
-              <p className="font-semibold">Totoal Downloads {downloads}</p>
+              <p className="font-semibold">Totoal Downloads {downloads}M</p>
             </span>
 
             <span className="flex items-center gap-1">

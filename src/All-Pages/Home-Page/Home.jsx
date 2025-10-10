@@ -19,7 +19,8 @@ const Home = () => {
             <Statistic></Statistic>
             <h1 className='text-center font-bold text-3xl my-3'>Trending Apps</h1>
             <div className='grid grid-col md:grid-cols-4 gap-3 mb-3'>
-                 <Suspense>
+                 <Suspense fallback={<span className="loading loading-bars loading-xl"></span>
+}>
                     {
                         Data.map(app=> <Card key={app.id} app={app} ></Card>)
                     }

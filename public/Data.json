@@ -26,7 +26,7 @@
     "size": 67,
     "reviews": 22100,
     "ratingAvg": 4.3,
-    "downloads": "4.1M",
+    "downloads": 4.1,
     "ratings": [
       { "name": "1 star", "count": 850 },
       { "name": "2 star", "count": 1030 },
@@ -36,15 +36,16 @@
     ]
   },
   {
-    "image": "data:image/jpeg;base64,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",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkBx9qYNlCrrvBOmMWmDewSwBClm94HhZdfQ&s",
     "title": "TravelMate",
     "companyName": "WanderTech",
     "id": 3,
     "description": "Ultimate travel planner",
+    
     "size": 89,
     "reviews": 15400,
     "ratingAvg": 4.7,
-    "downloads": "3.5M",
+    "downloads": 3.5,
     "ratings": [
       { "name": "1 star", "count": 340 },
       { "name": "2 star", "count": 520 },
@@ -62,7 +63,7 @@
     "size": 41,
     "reviews": 9800,
     "ratingAvg": 4.5,
-    "downloads": "1.9M",
+    "downloads": 1.9,
     "ratings": [
       { "name": "1 star", "count": 290 },
       { "name": "2 star", "count": 490 },
@@ -80,7 +81,7 @@
     "size": 75,
     "reviews": 14300,
     "ratingAvg": 4.8,
-    "downloads": "4.6M",
+    "downloads": 4.6,
     "ratings": [
       { "name": "1 star", "count": 250 },
       { "name": "2 star", "count": 420 },
@@ -98,7 +99,7 @@
     "size": 120,
     "reviews": 16800,
     "ratingAvg": 4.4,
-    "downloads": "5.2M",
+    "downloads": 5.2,
     "ratings": [
       { "name": "1 star", "count": 600 },
       { "name": "2 star", "count": 780 },
@@ -116,7 +117,7 @@
     "size": 56,
     "reviews": 11200,
     "ratingAvg": 4.2,
-    "downloads": "2.4M",
+    "downloads": 2.4,
     "ratings": [
       { "name": "1 star", "count": 510 },
       { "name": "2 star", "count": 770 },
@@ -134,7 +135,7 @@
     "size": 94,
     "reviews": 24300,
     "ratingAvg": 4.9,
-    "downloads": "8M",
+    "downloads": 8,
     "ratings": [
       { "name": "1 star", "count": 430 },
       { "name": "2 star", "count": 540 },
@@ -152,7 +153,7 @@
     "size": 48,
     "reviews": 8700,
     "ratingAvg": 4.3,
-    "downloads": "1.8M",
+    "downloads": 1.8,
     "ratings": [
       { "name": "1 star", "count": 210 },
       { "name": "2 star", "count": 380 },
@@ -170,7 +171,7 @@
     "size": 65,
     "reviews": 19800,
     "ratingAvg": 4.5,
-    "downloads": "3.9M",
+    "downloads": 3.9,
     "ratings": [
       { "name": "1 star", "count": 520 },
       { "name": "2 star", "count": 820 },
@@ -188,7 +189,7 @@
     "size": 110,
     "reviews": 15500,
     "ratingAvg": 4.6,
-    "downloads": "4.5M",
+    "downloads": 4.5,
     "ratings": [
       { "name": "1 star", "count": 350 },
       { "name": "2 star", "count": 470 },
@@ -206,7 +207,7 @@
     "size": 52,
     "reviews": 12200,
     "ratingAvg": 4.4,
-    "downloads": "2.6M",
+    "downloads": 2.6,
     "ratings": [
       { "name": "1 star", "count": 310 },
       { "name": "2 star", "count": 590 },
@@ -224,7 +225,7 @@
     "size": 134,
     "reviews": 17400,
     "ratingAvg": 4.7,
-    "downloads": "5.1M",
+    "downloads": 5.1,
     "ratings": [
       { "name": "1 star", "count": 410 },
       { "name": "2 star", "count": 620 },
@@ -242,7 +243,7 @@
     "size": 38,
     "reviews": 8900,
     "ratingAvg": 4.2,
-    "downloads": "1.5M",
+    "downloads": 1.5,
     "ratings": [
       { "name": "1 star", "count": 180 },
       { "name": "2 star", "count": 320 },
@@ -260,7 +261,7 @@
     "size": 99,
     "reviews": 14200,
     "ratingAvg": 4.5,
-    "downloads": "3.8M",
+    "downloads": 3.8,
     "ratings": [
       { "name": "1 star", "count": 400 },
       { "name": "2 star", "count": 610 },
@@ -278,7 +279,7 @@
     "size": 47,
     "reviews": 11200,
     "ratingAvg": 4.3,
-    "downloads": "2.1M",
+    "downloads": 2.1,
     "ratings": [
       { "name": "1 star", "count": 290 },
       { "name": "2 star", "count": 500 },
@@ -296,7 +297,7 @@
     "size": 72,
     "reviews": 15300,
     "ratingAvg": 4.6,
-    "downloads": "3.7M",
+    "downloads": 3.7,
     "ratings": [
       { "name": "1 star", "count": 360 },
       { "name": "2 star", "count": 540 },
@@ -314,7 +315,7 @@
     "size": 63,
     "reviews": 10200,
     "ratingAvg": 4.4,
-    "downloads": "2.9M",
+    "downloads": 2.9,
     "ratings": [
       { "name": "1 star", "count": 250 },
       { "name": "2 star", "count": 460 },
@@ -332,7 +333,7 @@
     "size": 80,
     "reviews": 14400,
     "ratingAvg": 4.7,
-    "downloads": "4.2M",
+    "downloads": 4.2,
     "ratings": [
       { "name": "1 star", "count": 270 },
       { "name": "2 star", "count": 400 },
@@ -350,7 +351,7 @@
     "size": 95,
     "reviews": 13200,
     "ratingAvg": 4.5,
-    "downloads": "3.4M",
+    "downloads": 3.4,
     "ratings": [
       { "name": "1 star", "count": 310 },
       { "name": "2 star", "count": 500 },
@@ -368,7 +369,7 @@
     "size": 58,
     "reviews": 11800,
     "ratingAvg": 4.4,
-    "downloads": "2.8M",
+    "downloads": 2.8,
     "ratings": [
       { "name": "1 star", "count": 260 },
       { "name": "2 star", "count": 480 },
@@ -386,7 +387,7 @@
     "size": 66,
     "reviews": 13500,
     "ratingAvg": 4.5,
-    "downloads": "3.2M",
+    "downloads": 3.2,
     "ratings": [
       { "name": "1 star", "count": 300 },
       { "name": "2 star", "count": 530 },
@@ -404,7 +405,7 @@
     "size": 62,
     "reviews": 12700,
     "ratingAvg": 4.6,
-    "downloads": "3.6M",
+    "downloads": 3.6,
     "ratings": [
       { "name": "1 star", "count": 280 },
       { "name": "2 star", "count": 490 },
@@ -422,7 +423,7 @@
     "size": 53,
     "reviews": 11200,
     "ratingAvg": 4.4,
-    "downloads": "2.9M",
+    "downloads": 2.9,
     "ratings": [
       { "name": "1 star", "count": 230 },
       { "name": "2 star", "count": 450 },

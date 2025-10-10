@@ -57,7 +57,7 @@ const Details = () => {
         <div className="card-body md:w-2/3 flex flex-col justify-between">
           <div>
             <h2 className="text-xl font-bold mb-2 text-blue-900">{title}</h2>
-            <p className="text-gray-600 mb-4">Description: {description}</p>
+            <p className="text-gray-600 mb-4">{description}</p>
           </div>
 
           {/* Ratings & Downloads */}
@@ -68,7 +68,7 @@ const Details = () => {
                 src="/icon-downloads.png"
                 alt="Downloads"
               />
-              <p className="font-semibold">Totoal Downloads {downloads}</p>
+              <p className="font-bold">Downloads {downloads}</p>
             </span>
 
             <span className="flex items-center gap-1">
@@ -77,8 +77,9 @@ const Details = () => {
                 src="/icon-ratings.png"
                 alt="Ratings"
               />
-              <p className="font-semibold">Average Ratings {ratingAvg}</p>
+              <p className="font-bold">Ratings {ratingAvg}</p>
             </span>
+            <span className="font-bold">Reviews {reviews}</span>
           </div>
 
           {/* Install Button */}
@@ -125,6 +126,9 @@ const Details = () => {
       draggable
       pauseOnHover
     />
+    <h1 className="font-bold text-2xl">App Description</h1>
+      <p className=" text-justify">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque suscipit, mauris at dapibus viverra, nisl sapien luctus nunc, et ultrices nunc sem in orci. Fusce sit amet est neque. Donec euismod, justo at hendrerit cursus, orci purus convallis tortor, a accumsan elit massa in nunc. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Nulla facilisi. Sed eget nibh id turpis tincidunt ultrices. Praesent porttitor, velit sed vulputate tincidunt, elit nisl gravida ligula, vel feugiat est elit vitae nisi.
+      </p>
     </div>
   );
 };
